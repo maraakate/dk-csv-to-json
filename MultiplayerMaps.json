@@ -90,11 +90,6 @@
     "mapname": "E1-Black and White [U]"
   },
   {
-    "map": "hci",
-    "maptype": "deathmatch",
-    "mapname": "E1-HydroChlorideInjection [U]"
-  },
-  {
     "map": "G2",
     "maptype": "deathmatch",
     "mapname": "E1-Gibbler on the Roof 2 [U]"
@@ -195,6 +190,11 @@
     "mapname": "E1-Gibcity 3 [U]"
   },
   {
+    "map": "gibcity5",
+    "maptype": "deathmatch",
+    "mapname": "E1-Gibcity 5 [U]"
+  },
+  {
     "map": "killme",
     "maptype": "deathmatch",
     "mapname": "E1-HCI's Killme [U]"
@@ -212,7 +212,7 @@
   {
     "map": "hci",
     "maptype": "deathmatch",
-    "mapname": "E1-HCI's HCI [U]"
+    "mapname": "E1-HCI [U]"
   },
   {
     "map": "gawd",
@@ -310,11 +310,6 @@
     "mapname": "E2-Shit [U]"
   },
   {
-    "map": "discamelot",
-    "maptype": "deathmatch",
-    "mapname": "E2-DI-'s Camelot [U]"
-  },
-  {
     "map": "e3dm1",
     "maptype": "deathmatch",
     "mapname": "E3-Wizard's Roost"
@@ -368,6 +363,11 @@
     "map": "rex4",
     "maptype": "deathmatch",
     "mapname": "E3-[HCI]Rex's Rex 4 [U]"
+  },
+  {
+    "map": "discamelot",
+    "maptype": "deathmatch",
+    "mapname": "E3-DI-'s Camelot [U]"
   },
   {
     "map": "dismovmap3",
@@ -433,11 +433,6 @@
     "map": "gibcity4",
     "maptype": "deathmatch",
     "mapname": "E4-Gibcity 4 [U]"
-  },
-  {
-    "map": "gibcity5",
-    "maptype": "deathmatch",
-    "mapname": "E4-Gibcity 5 [U]"
   },
   {
     "map": "slicedm1",

@@ -474,5 +474,105 @@
  {
    "mapname": "uboot4",
    "song": "e4f"
- }
+ },
+ {
+   "mapname": "hotstreetrev1",
+   "song": "e4b"
+ },
+  {
+    "mapname": "hotstreetrev1v2",
+    "song": "e4b"
+  },
+  {
+    "mapname": "dm2",
+    "song": "dm1_facerake"
+  },
+  {
+    "mapname": "e3KOTH",
+    "song": "e3d"
+  },
+  {
+    "mapname": "notredame",
+    "song": "e3c"
+  },
+  {
+    "mapname": "e2shit",
+    "song": "e2b"
+  },
+  {
+    "mapname": "e2canyon",
+    "song": "e2d"
+  },
+  {
+    "mapname": "e2poseidon",
+    "song": "e2b"
+  },
+  {
+    "mapname": "discusarenav2",
+    "song": "e2d"
+  },
+  {
+    "mapname": "e2arena",
+    "song": "e2d"
+  },
+  {
+    "mapname": "zeusquest",
+    "song": "e2d"
+  },
+  {
+    "mapname": "discamelot",
+    "song": "dm3_evil"
+  },
+  {
+    "mapname": "cavern",
+    "song": "e3a"
+  },
+  {
+    "mapname": "cpdm6",
+    "song": "dm3_evil"
+  },
+  {
+    "mapname": "dismovmap3",
+    "song": "dm3_death"
+  },
+  {
+    "mapname": "e3q2dm1",
+    "song": "q2_track07"
+  },
+  {
+    "mapname": "e4nizcorpses",
+    "song": "e4a"
+  },
+  {
+    "mapname": "e4e1dm2a",
+    "song": "dm1_facerake"
+  },
+  {
+    "mapname": "e4q2dm1",
+    "song": "q2_track07"
+  },
+  {
+    "mapname": "gibcity2",
+    "song": "dm4_kick"
+  },
+  {
+    "mapname": "gibcity4",
+    "song": "dm4_kick"
+  },
+  {
+    "mapname": "gibcity5",
+    "song": "e1c"
+  },
+  {
+    "mapname": "timestream23",
+    "song": "Surrounded_by_Evil"
+  },
+  {
+    "mapname": "timestream34",
+    "song": "Surrounded_by_Evil"
+  },
+  {
+    "mapname": "e1dm3",
+    "song":  "e1c"
+  }
 ]
